@@ -53,6 +53,12 @@ The male same-year annual-change correlation is **-0.504**, but weakens to **-0.
 
 > **Main conclusion:** First-marriage timing and composition shifted toward older ages. The annual housing-price association is sensitive to model timing and the observation window. None of the four primary HAC regression tests remains below 0.05 after Holm adjustment.
 
+### How to read these results
+
+- **A negative annual-change correlation** means years with higher price growth tended to have smaller increases in median marriage age. It does not mean marriage ages necessarily fell, or that prices caused individuals to marry earlier.
+- **Same year versus lag:** the lagged comparison pairs last year's price growth with this year's change in median marriage age. It is a timing comparison, not a causal delay estimate.
+- **HAC and Holm:** HAC adjusts a model's uncertainty for changing variability and serial dependence. Holm adjusts the four primary p-values for multiple comparisons. A small unadjusted p-value alone does not establish the overall conclusion.
+
 ### Method in six steps
 
 1. Audit sources and describe 29 complete annual observations.
@@ -66,7 +72,7 @@ The male same-year annual-change correlation is **-0.504**, but weakens to **-0.
 
 The study contains only **29 annual aggregate observations**. It does not control for income, mortgage rates, education or public-housing conditions, and it cannot identify individual marriage decisions or causal effects. The raw snapshot is fixed at **6 November 2026**; later official revisions are not silently substituted.
 
-Next, I will add economic controls, compare alternative lag structures and investigate how household-level evidence could test mechanisms more directly. I will also improve the portfolio through a classmate review and record the corresponding revision commit.
+Next, I will add economic controls, compare alternative lag structures and investigate how household-level evidence could test mechanisms more directly. I have added plain-language explanations after an AI-assisted review. A real classmate review is still a follow-up task and is not claimed as completed.
 
 ## Sources and responsible sharing
 
