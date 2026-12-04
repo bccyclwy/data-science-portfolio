@@ -27,6 +27,14 @@ My semester project investigates housing prices and first marriage in Hong Kong.
 
 **Research question:** How were annual housing-price changes associated with first-marriage timing and age composition in Hong Kong from 1997 to 2025?
 
+### Project at a glance
+
+| What to identify | Summary |
+|---|---|
+| Purpose | Examine housing-price changes and first-marriage timing/composition in Hong Kong, using 29 annual observations from 1997 to 2025. |
+| Main finding | First marriages shifted toward older ages. Among first-marrying women, the 30–34 share rose from 17.52% to 37.84%. Housing-price associations vary by timing and window; none of four primary regression tests passes Holm adjustment at 5%. |
+| Main limitation | Annual aggregate, observational data with omitted economic variables cannot establish effects on individual marriage decisions. |
+
 **Status:** Analysis completed. The portfolio remains open to feedback and improvements.
 
 **My contribution:** I implemented the six-step analytical workflow, calculated the models and robustness checks, and produced the analytical charts and result tables. Team contributions also included research context, source-definition review, proposal planning and reporting.
